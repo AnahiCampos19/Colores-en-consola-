@@ -1,0 +1,16 @@
+{
+  "name": "colores",
+  "version": "1.0.0",
+  "description": "",
+  "main": "colores.js",
+  "scripts": {
+    "dev": "node colores.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Paola Fraticola",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.3.0"
+  }
+}
